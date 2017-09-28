@@ -1,0 +1,1 @@
+If you fix a bug you discovered or have development ideas, feel free to make a pull request.
