@@ -1,5 +1,5 @@
 PubNative Library is used to implement API based native ads in iOS. PubNative SDK is a mediation layer for integrating multiple ad networks inside your app with the remote control using the PubNative Dashboard.  
-It means using PubNative Mediation SDK you can integrate PubNative network as well as other multiple ad networks in your app to implement native and standard ads. If you are using [PubNative Library](https://github.com/pubnative/pubnative-ios-library) in your app, you can migrate to [PubNative SDK](https://github.com/pubnative/pubnative-ios-sdk-private) by following these simple steps.
+It means using PubNative Mediation SDK you can integrate PubNative network as well as other multiple ad networks in your app to implement native and standard ads. If you are using [PubNative Library](https://github.com/pubnative/pubnative-ios-library) in your app, you can migrate to [PubNative SDK](https://github.com/pubnative/pubnative-ios-sdk) by following these simple steps.
 
 ### Step 1. Requirements
 
@@ -45,7 +45,7 @@ PNRequest *request = [[PNRequest alloc] init]
 [request startWithAppToken:"<APP_TOKEN>" placementName:"<PLACEMENT_NAME>" delegate: self]
 ```
 
-_You can set up several data before starting the request by using the helper `PNRequest` methods. You can find more about it [here](https://github.com/pubnative/pubnative-ios-sdk-private/wiki/Targeting)._
+_You can set up several data before starting the request by using the helper `PNRequest` methods. You can find more about it [here](https://github.com/pubnative/pubnative-ios-sdk/wiki/Targeting)._
 
 ### Step 4. Track Ad
 
@@ -104,4 +104,4 @@ model.delegate = self;
 }
 ```
 
-_You can find more about tracking ad view [here](https://github.com/pubnative/pubnative-ios-sdk-private/wiki/Track)_
+_You can find more about tracking ad view [here](https://github.com/pubnative/pubnative-ios-sdk/wiki/Track)_

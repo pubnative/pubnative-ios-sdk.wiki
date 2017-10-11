@@ -8,6 +8,6 @@ Pubnative's native advertisements follow the natural form and function of the us
 
 For native ad you need to first create a request, fill it with your data and start it providing a callback for the ad response.
 
-* [Request Native Ad](https://github.com/pubnative/pubnative-ios-sdk-private/wiki/Request-Native-Ad)
-* [Fill view with data](https://github.com/pubnative/pubnative-ios-sdk-private/wiki/Fill-view)
-* [Track Native Ad](https://github.com/pubnative/pubnative-ios-sdk-private/wiki/Track-Native-Ad)
+* [Request Native Ad](https://github.com/pubnative/pubnative-ios-sdk/wiki/Request-Native-Ad)
+* [Fill view with data](https://github.com/pubnative/pubnative-ios-sdk/wiki/Fill-view)
+* [Track Native Ad](https://github.com/pubnative/pubnative-ios-sdk/wiki/Track-Native-Ad)
