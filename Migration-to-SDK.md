@@ -3,16 +3,16 @@ It means using PubNative Mediation SDK you can integrate PubNative network as we
 
 ### Step 1. Requirements
 
-Before migrating from PubNative Library to PubNative SDK, you need to get `Placement Name` and `App Token` configured in the PubNative Dashboard and OS should be greater than 8.0. Other requirements will remain same for PubNative SDK.
+Before migrating from PubNative Library to PubNative SDK, you need to get `**Placement Name**` and `**App Token**` configured in the PubNative Dashboard and OS should be greater than 8.0. Other requirements will remain same for PubNative SDK.
 
 ### Step 2. Replace Dependency  
 
-If you have imported `PubnativeLibrary.Framework`, remove it from your project and clone the repository and drag'n'drop the `sdk/sdk` folder into your app (**be sure to check the "Copy items into destination group's folder" option**).
+If you have imported **PubnativeLibrary.Framework**, remove it from your project and clone the repository and drag and drop the `sdk/sdk` folder into your app (**Be sure to check the "Copy items into destination group's folder" option**).
 
 ### Step 3. Change Ad request
 
-Pubnative Library uses `PNAdRequestParameters` and `PNAdRequest` for ad request while PubNative SDK uses `PNRequest`.
-You need to replace ad request from `PNAdRequestParameters` and `PNAdRequest` to `PNRequest` as following : 
+Pubnative Library uses **PNAdRequestParameters** and **PNAdRequest** for ad request while PubNative SDK uses **PNRequest**.
+You need to replace ad request from **PNAdRequestParameters** and **PNAdRequest** to **PNRequest** as following : 
 
 ```objective-c
 #import <PubNativeLibrary/Pubnative.h>
@@ -33,19 +33,19 @@ self.request = [PNAdRequest request:<YOUR_SELECTED_REQUEST_TYPE>
 
 replace it with
 
-_Swift:_
+**Swift:**
 ```swift
 let request = PNRequest()
 request.startWithAppToken("<APP_TOKEN>", placementName: "<PLACEMENT_NAME>", delegate: self)
 ```
 
-_Objective-C:_
+**Objective-C:**
 ```objective-c 
 PNRequest *request = [[PNRequest alloc] init]
 [request startWithAppToken:"<APP_TOKEN>" placementName:"<PLACEMENT_NAME>" delegate: self]
 ```
 
-_You can set up several data before starting the request by using the helper `PNRequest` methods. You can find more about it [here](https://github.com/pubnative/pubnative-ios-sdk/wiki/Targeting)._
+_You can set up several data before starting the request by using the helper **PNRequest** methods. You can find more about it [here](https://github.com/pubnative/pubnative-ios-sdk/wiki/Targeting)._
 
 ### Step 4. Track Ad
 
@@ -63,21 +63,22 @@ Replace
 
 with
 
-_Swift:_
+**Swift:**
 ```swift
 ad.startTrackingView(<AD_CONTAINER_VIEW_GROUP>, withViewController:<CONTROLLER>)
 ```
 
-_Objective-C:_
+**Objective-C:**
 ```objective-c
 [ad startTrackingView:<AD_CONTAINER_VIEW_GROUP> withViewController:<CONTROLLER>];
 ```
 
-You can also set up a listener on the model to listen for callbacks on the tracking process.
+You can also set up a delegate on the model to listen for callbacks on the tracking process.
 
-_Swift:_
+**Swift:**
 ```swift
-class YourClass: PNAdModelDelegate {
+class YourClass: PNAdModelDelegate 
+{
 //...
 model.delegate = self
 //...
@@ -86,8 +87,10 @@ func pubantiveAdDidConfirmImpression(ad: PNAdModel!)
     //Impression was just recorded
 }
 ```
+//...
+}
 
-_Objective-C:_
+**Objective-C:**
 ```objective-c
 @interface YourInterface () PNAdModelDelegate
 //...
@@ -103,5 +106,6 @@ model.delegate = self;
     //The ad was clicked, the ad will be opened right after this
 }
 ```
+//...
 
-_You can find more about tracking ad view [here](https://github.com/pubnative/pubnative-ios-sdk/wiki/Track)_
+_You can find more about tracking ad view [here](https://github.com/pubnative/pubnative-ios-sdk/wiki/Tracking)_
