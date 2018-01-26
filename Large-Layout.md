@@ -1,27 +1,21 @@
-Large layout Ad is mediation of standard units that can be configured from the PubNative dashboard. Large layout ad view contains a predefined set of icon, banner, title, description, CTA and disclosure view. You can choose ad type from PubNative dashboard like video only, banner only or description-banner-icon etc.
+Large Layout Ad is mediation of standard units that can be configured from the PubNative dashboard. Large Layout Ad view contains a predefined set of icon, banner, title, description, CTA and disclosure view. You can choose an ad type from PubNative dashboard like video only, banner only or description-banner-icon etc.
 You will get a fully created view in Large Layout that can be shown on screen using `show` method. If you want to remove an ad from the screen or you're exiting the activity, you can use `hide` method.
 
-***
 ## Getting Started
 
-* Before integrating large layout ads in your app, you’ll need to go through the steps in our Getting started guide, create an account on PubNative and integrate the SDK into your project.
-* Add a large layout ad unit to your app in the PubNative dashboard.
+* Before integrating Large Layout Ads in your app, you’ll need to go through the steps in our Getting started guide, create an account on PubNative and integrate the SDK into your project.
+* Add a Large Layout Ad unit to your app in the PubNative dashboard.
 * Make sure you have added the ad network SDKs you wish to use in your app.
 
+For Large Layout Ads, first, you need to create a layout, then integrate lifecycle callbacks and load the ad. After these steps, you can start using it.
+
+* [Create Large Layout](https://github.com/pubnative/pubnative-ios-sdk/wiki/Create-Large-Layout)
+* [Integrate Lifecycle Callbacks for Large Layout](https://github.com/pubnative/pubnative-ios-sdk/wiki/Integrate-Lifecycle-Callbacks-for-Large-Layout)
+* [Load Large Layout Ad](https://github.com/pubnative/pubnative-ios-sdk/wiki/Load-Large-Layout-Ad)
+* [Use Large Layout Ad](https://github.com/pubnative/pubnative-ios-sdk/wiki/Use-Large-Layout-Ad)
+
 ***
-## Integration
-### 1. Create Layout
-You can create predefined large layout ad request using `PNLargeLayout`
-
-_Swift:_
-```swift
-let largeLayout = PNLargeLayout()
-```
-
-_Objective-C:_
-```objective-c
-PNLargeLayout *largeLayout = [[PNLargeLayout alloc] init];
-```
+**[<- Configure the iOS SDK](https://github.com/pubnative/pubnative-ios-sdk/wiki/Configure-the-iOS-SDK)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[-> Large Layout Ads](https://github.com/pubnative/pubnative-ios-sdk/wiki/Large-Layout-Ads)**
 
 ### 2. Integrate lifecycle Callbacks
 
