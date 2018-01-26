@@ -1,4 +1,4 @@
-You can create predefined Small Layout ad request using `PNSmallLayout`
+You can create predefined Small Layout ad request using **PNSmallLayout**.
 
 **Swift:**
 ```swift
