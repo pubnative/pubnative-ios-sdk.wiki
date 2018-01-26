@@ -12,27 +12,12 @@ Predefined fixed size for Small layout ad view is **`320 x 80`**.
 For Small Layout Ads, first, you need to create a layout, then integrate lifecycle callbacks and load the ad. After these steps, you can start using it.
 
 * [Create Small Layout](https://github.com/pubnative/pubnative-ios-sdk/wiki/Create-Small-Layout)
-* [Integrate Lifecycle Callbacks for Small Layout]()
-* [Load Small Layout Ad]()
+* [Integrate Lifecycle Callbacks for Small Layout](https://github.com/pubnative/pubnative-ios-sdk/wiki/Integrate-Lifecycle-Callbacks-for-Small-Layout)
+* [Load Small Layout Ad](https://github.com/pubnative/pubnative-ios-sdk/wiki/Load-Small-Layout-Ad)
 * [Use Small Layout Ad]()
 
 ***
 **[<- Configure the iOS SDK](https://github.com/pubnative/pubnative-ios-sdk/wiki/Configure-the-iOS-SDK)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[-> Medium Layout Ads](https://github.com/pubnative/pubnative-ios-sdk/wiki/Medium-Layout-Ads)**
-
-### 3. Load Ad
-
-To load Small layout Ad
-
-_Swift:_
-```swift
-smallLayout.load(withAppToken: "<YOUR_APP_TOKEN>", placement: "<YOUR_PLACEMENT>", delegate: self)
-```
-
-_Objective-C:_
-```objective-c
-[smallLayout loadWithAppToken:@"<YOUR_APP_TOKEN>" placement:@"<YOUR_PLACEMENT>" delegate:self];
-```
-For getting callbacks from `PNLayout`, you should implement `PNLayoutLoadDelegate` for your class. Once an ad is loaded, You will get a fully created view that can be placed in any View.
 
 ### 4. Use the ad
 
