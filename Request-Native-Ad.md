@@ -1,6 +1,6 @@
 In order to request an ad, you need to create a request, fill it with your data and start it providing a callback for the ad response.
 
-You can set up several data before starting the request by using the `PNRequest` helper methods. This is an optional usage but in the long term, it will seriously improve your ad placement behavior.
+You can set up several data before starting the request by using the **PNRequest** helper methods. This is an optional usage but in the long term, it will seriously improve your ad placement behavior.
 
 **Swift:**
 ```swift
