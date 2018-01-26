@@ -8,7 +8,7 @@ This documentation facilitates the integration of PubNative iOS SDK.
 
 For more integration examples, refer to our [PubNative iOS SDK Integration Samples](https://github.com/pubnative/pubnative-ios-integration-examples). You can find common integration scenarios such as:
 
-* Native
+* Native Ad
 * Small Layout Ad
 * Medium Layout Ad
 * Large Layout Ad
