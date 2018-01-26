@@ -15,8 +15,6 @@
 
 **Misc**
 * [License](https://github.com/pubnative/pubnative-ios-sdk/wiki/License)
-* [Contribution](https://github.com/pubnative/pubnative-ios-sdk/wiki/Contribution)
-
 
 **Other**
 * [Migration to SDK](https://github.com/pubnative/pubnative-ios-sdk/wiki/Migration-to-SDK)
