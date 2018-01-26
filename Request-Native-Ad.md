@@ -1,8 +1,6 @@
-In order to request an Ad, you need to create a request, fill it with your data and start it providing a callback for the ad response.
+In order to request an ad, you need to create a request, fill it with your data and start it providing a callback for the ad response.
 
-You can set up several data before starting the request by using the helper `PNRequest` methods. This is an optional usage but in the long term will seriously improve your ad placement behavior.
-
-Here is a sample on how to use it.
+You can set up several data before starting the request by using the `PNRequest` helper methods. This is an optional usage but in the long term, it will seriously improve your ad placement behavior.
 
 _Swift:_
 ```swift
@@ -20,18 +18,24 @@ For getting callbacks from `PNRequest`, you should implement `PNRequestDelegate`
 
 _Swift:_
 ```swift
-class YourClass: PNRequestDelegate {
+class YourClass: PNRequestDelegate
+{
 //...
-func pubnativeRequestDidStart(_ request: PNRequest!) {
+func pubnativeRequestDidStart(_ request: PNRequest!) 
+{
     // Request started
 }
     
-func pubnativeRequest(_ request: PNRequest!, didFail error: Error!) {
+func pubnativeRequest(_ request: PNRequest!, didFail error: Error!) 
+{
     // Request failed
 }
     
-func pubnativeRequest(_ request: PNRequest!, didLoad ad: PNAdModel!) {
+func pubnativeRequest(_ request: PNRequest!, didLoad ad: PNAdModel!) 
+{
     // Request return the Ad
+}
+//...
 }
 ```
 
@@ -43,14 +47,17 @@ _Objective-C:_
 {
     // Request started
 }
--(void)pubnativeRequest:(PNRequest *)request didLoad:(PNAdModel*)ad
+
+-(void)pubnativeRequest:(PNRequest *)request didLoad:(PNAdModel *)ad
 {
     // Request return the Ad
 }
--(void)pubnativeRequest:(PNRequest *)request didFail:(NSError*)error
+
+-(void)pubnativeRequest:(PNRequest *)request didFail:(NSError *)error
 {
     // Request failed
 }
+//...
 ```
 
 #### Cache Resource
@@ -59,7 +66,7 @@ By default, resources would be cached before serving the ad. You can set it to f
 
 _Swift:_
 ```swift
-request.cacheResources = BOOL
+request.cacheResources = Bool
 ```
 
 _Objective-C:_
