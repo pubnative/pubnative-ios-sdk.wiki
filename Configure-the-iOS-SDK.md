@@ -4,7 +4,7 @@ There are certain parameters that should be configured in the SDK before doing a
 
 **Swift:**
 ```swift
-Pubnative.setCoppaMode(boolean)
+Pubnative.setCoppaMode(bool)
 ```
 
 **Objective-C:**
@@ -42,7 +42,7 @@ In development, you should setup Test Mode as **`true`** for our SDK and disable
 
 **Swift:**
 ```swift
-Pubnative.setTestMode(BOOL)
+Pubnative.setTestMode(Bool)
 ```
 
 **Objective-C:**
