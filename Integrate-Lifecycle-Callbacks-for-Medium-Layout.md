@@ -35,7 +35,7 @@ func layout(_ layout: PNLayout!, didFailLoading error: Error!)
 ```
 
 You can track the tracking process, user interaction and ad behavior with callbacks using `PNLayoutTrackDelegate`. **But you should set delegate only when Layout has been already loaded.**
-You need to set listener as;
+You need to set the delegate as;
 
 **Swift:**
 ```swift
