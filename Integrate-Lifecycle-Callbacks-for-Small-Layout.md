@@ -76,4 +76,4 @@ smallLayout.trackDelegate = self;
 ```
 
 ***
-**[<- Create Small Layout](https://github.com/pubnative/pubnative-ios-sdk/wiki/Create-Small-Layout)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[-> Load Small Layout Ad]()**
+**[<- Create Small Layout](https://github.com/pubnative/pubnative-ios-sdk/wiki/Create-Small-Layout)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[-> Load Small Layout Ad](https://github.com/pubnative/pubnative-ios-sdk/wiki/Load-Small-Layout-Ad)**
