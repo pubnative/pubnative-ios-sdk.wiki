@@ -1,4 +1,4 @@
-You can create predefined Large Layout Ad request using `PNLargeLayout`
+You can create predefined Large Layout Ad request using **PNLargeLayout**.
 
 **Swift:**
 ```swift
