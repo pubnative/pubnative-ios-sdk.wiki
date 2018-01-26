@@ -15,7 +15,7 @@ For Large Layout Ads, first, you need to create a layout, then integrate lifecyc
 * [Use Large Layout Ad](https://github.com/pubnative/pubnative-ios-sdk/wiki/Use-Large-Layout-Ad)
 
 ***
-**[<- Configure the iOS SDK](https://github.com/pubnative/pubnative-ios-sdk/wiki/Configure-the-iOS-SDK)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[-> Large Layout Ads](https://github.com/pubnative/pubnative-ios-sdk/wiki/Large-Layout-Ads)**
+**[<- Configure the iOS SDK](https://github.com/pubnative/pubnative-ios-sdk/wiki/Configure-the-iOS-SDK)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[-> License](https://github.com/pubnative/pubnative-ios-sdk/wiki/License)**
 
 ### 2. Integrate lifecycle Callbacks
 
