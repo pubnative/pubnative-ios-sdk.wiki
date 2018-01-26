@@ -1,5 +1,5 @@
 Small Layout Ad is mediation of standard units that can be configured from the PubNative dashboard. Small Layout Ad view contains a predefined set of icon, banner, title, description, CTA and disclosure view. You can choose an ad type from PubNative dashboard like banner only, description-banner-icon or, title-icon-description etc.
-Predefined fixed size for Small layout ad view is **`320 x 80`**.
+Predefined fixed size for Small layout Ad view is **`320 x 80`**.
 
 ![Small Layout](https://cloud.githubusercontent.com/assets/1582526/23458755/764c0fda-fea3-11e6-90b8-5ad35eaf0f6b.png)
 
