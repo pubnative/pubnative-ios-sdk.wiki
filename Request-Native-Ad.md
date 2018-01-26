@@ -14,7 +14,7 @@ PNRequest *request = [[PNRequest alloc] init];
 [request startWithAppToken:@"<APP_TOKEN>" placementName:@"<PLACEMENT_NAME>" delegate: self];
 ```
 
-For getting callbacks from `PNRequest`, you should implement `PNRequestDelegate` for your class:
+For getting callbacks from **PNRequest**, you should implement **PNRequestDelegate** for your class:
 
 **Swift:**
 ```swift
