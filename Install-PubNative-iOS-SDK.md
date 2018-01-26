@@ -4,7 +4,7 @@
 
 3. Put it after your step to Embed Frameworks, set it to use `/bin/sh` and enter the following script:
 
-```
+```shell
 APP_PATH="${TARGET_BUILD_DIR}/${WRAPPER_NAME}"
 
 find "$APP_PATH" -name 'Pubnative.framework' -type d | while read -r FRAMEWORK
