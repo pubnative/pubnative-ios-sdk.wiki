@@ -19,21 +19,6 @@ For Small Layout Ads, first, you need to create a layout, then integrate lifecyc
 ***
 **[<- Configure the iOS SDK](https://github.com/pubnative/pubnative-ios-sdk/wiki/Configure-the-iOS-SDK)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[-> Medium Layout Ads](https://github.com/pubnative/pubnative-ios-sdk/wiki/Medium-Layout-Ads)**
 
-***
-## Integration
-### 1. Create Layout
-You can create predefined small layout ad request using `PNSmallLayout`
-
-_Swift:_
-```swift
-let smallLayout = PNSmallLayout()
-```
-
-_Objective-C:_
-```objective-c
-PNSmallLayout *smallLayout = [[PNSmallLayout alloc] init];
-```
-
 ### 2. Integrate lifecycle Callbacks
 
 You can track the load process, user interaction and ad behavior with callbacks using `PNLayoutLoadDelegate`.
