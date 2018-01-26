@@ -15,7 +15,7 @@ UIView *layoutView = smallLayout.viewController.view;
 // Inject the view into your view container
 [smallLayout startTrackingView];
 ```
-It is highly recommended that if you have a scrolling view and you want to stop tracking the ad view (which is recommended when the ad disappears from the screen), you can use the `stopTrackingView()` method
+It is highly recommended that if you have a scrolling view and you want to stop tracking the ad view (which is recommended when the ad disappears from the screen), you can use the `stopTrackingView()` method.
 
 **Swift:**
 ```swift
