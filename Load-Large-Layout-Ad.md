@@ -5,7 +5,7 @@ To load Large Layout Ad;
 largeLayout.load(withAppToken: "<YOUR_APP_TOKEN>", placement: "<YOUR_PLACEMENT>", delegate: self)
 ```
 
-_Objective-C:_
+**Objective-C:**
 ```objective-c
 [largeLayout loadWithAppToken:@"<YOUR_APP_TOKEN>" placement:@"<YOUR_PLACEMENT>" delegate:self];
 ```
