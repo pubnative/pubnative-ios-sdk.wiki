@@ -6,7 +6,7 @@ Through PubNative, publishers can request over 20 parameters to enrich their ads
 
 This documentation facilitates the integration of PubNative iOS SDK.
 
-For more integration examples, refer to our [PubNative iOS SDK Integration Samples](https://github.com/pubnative/pubnative-ios-integration-examples). You can find common integration examples such as:
+For more integration examples, refer to our [PubNative iOS SDK Integration Samples](https://github.com/pubnative/pubnative-ios-integration-examples). You can find common integration scenarios such as:
 
 * Native
 * Small Layout Ad
