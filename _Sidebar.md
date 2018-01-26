@@ -2,7 +2,7 @@
 
 **Integrating the PubNative SDK** 
 * [Requirements](https://github.com/pubnative/pubnative-ios-sdk/wiki/Requirements)
-* [Install Pubnative SDK](https://github.com/pubnative/pubnative-ios-sdk/wiki/Install-Pubnative-SDK)
+* [Install Pubnative iOS SDK](https://github.com/pubnative/pubnative-ios-sdk/wiki/Install-Pubnative-iOS-SDK)
 * [Configure SDK](https://github.com/pubnative/pubnative-ios-sdk/wiki/Configure-SDK)
 
 
