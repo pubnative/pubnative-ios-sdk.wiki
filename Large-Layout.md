@@ -16,23 +16,3 @@ For Large Layout Ads, first, you need to create a layout, then integrate lifecyc
 
 ***
 **[<- Configure the iOS SDK](https://github.com/pubnative/pubnative-ios-sdk/wiki/Configure-the-iOS-SDK)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[-> License](https://github.com/pubnative/pubnative-ios-sdk/wiki/License)**
-
-### 4. Use the ad
-
-Once the PNLayoutLoadDelegate callback is invoked you can show the ad using the `show` method or hide externally using `hide`. Expect the user to close the ad by itself unless you have a specific need to hide it. If the ad is not ready any interaction with this method will do nothing
-
-_Swift:_
-```swift
-// Use this to show the full screen interstitial
-largeLayout.show()
-// Use this to hide the full screen interstitial
-largeLayout.hide()
-```
-
-_Objective-C:_
-```objective-c
-// Use this to show the full screen interstitial
-[largeLayout show];
-// Use this to hide the full screen interstitial
-[largeLayout hide];
-```
