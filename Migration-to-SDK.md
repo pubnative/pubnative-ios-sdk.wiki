@@ -3,7 +3,7 @@ It means using PubNative Mediation SDK you can integrate PubNative network as we
 
 ### Step 1. Requirements
 
-Before migrating from PubNative Library to PubNative SDK, you need to get **`Placement Name`** and **`App Token`** configured in the PubNative Dashboard and OS should be greater than 8.0. Other requirements will remain same for PubNative SDK.
+Before migrating from PubNative Library to PubNative SDK, you need to get **`Placement Name`** and **`App Token`** configured in the PubNative Dashboard and OS should be greater than 8.0. (Base SDK supports 8.0 and up. Full-featured SDK supports 9.0 and up.) Other requirements will remain same for PubNative SDK.
 
 ### Step 2. Replace Dependency  
 
