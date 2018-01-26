@@ -1,4 +1,4 @@
-PubNative's Native Ads follow the natural form and function of the user experience. Native Ads take the shape into which they are placed. They provide contents of the ad to the publisher, it's up to the publisher to make a design of the ad according to the app.
+PubNative's Native Ads follow the natural form and function of the user experience. Native Ads take the shape into which they are placed. They provide content of the ad to the publisher, it's up to the publisher to make a design of the ad according to the app.
 
 ### Getting Started
 
