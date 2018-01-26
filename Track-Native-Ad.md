@@ -63,4 +63,4 @@ pubnativeAdModel.delegate = self;
 ```
 
 ***
-**[<- Fill View With Data](https://github.com/pubnative/pubnative-ios-sdk/wiki/Fill-View-With-Data)
+**[<- Fill View With Data](https://github.com/pubnative/pubnative-ios-sdk/wiki/Fill-View-With-Data)**
