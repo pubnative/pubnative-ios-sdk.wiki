@@ -11,4 +11,4 @@ PNSmallLayout *smallLayout = [[PNSmallLayout alloc] init];
 ```
 
 ***
-**[<- Small Layout Ads](https://github.com/pubnative/pubnative-ios-sdk/wiki/Small-Layout-Ads)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[-> Integrate Lifecyle Callbacks for Small Layout]()**
+**[<- Small Layout Ads](https://github.com/pubnative/pubnative-ios-sdk/wiki/Small-Layout-Ads)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[-> Integrate Lifecyle Callbacks for Small Layout](https://github.com/pubnative/pubnative-ios-sdk/wiki/Integrate-Lifecycle-Callbacks-for-Small-Layout)**
