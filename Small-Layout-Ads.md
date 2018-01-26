@@ -11,79 +11,13 @@ Predefined fixed size for Small layout ad view is **`320 x 80`**.
 
 For Small Layout Ads, first, you need to create a layout, then integrate lifecycle callbacks and load the ad. After these steps, you can start using it.
 
-* [Create Small Layout]()
+* [Create Small Layout](https://github.com/pubnative/pubnative-ios-sdk/wiki/Small-Layout-Ads)
 * [Integrate Lifecycle Callbacks for Small Layout]()
 * [Load Small Layout Ad]()
 * [Use Small Layout Ad]()
 
 ***
 **[<- Configure the iOS SDK](https://github.com/pubnative/pubnative-ios-sdk/wiki/Configure-the-iOS-SDK)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[-> Medium Layout Ads](https://github.com/pubnative/pubnative-ios-sdk/wiki/Medium-Layout-Ads)**
-
-### 2. Integrate lifecycle Callbacks
-
-You can track the load process, user interaction and ad behavior with callbacks using `PNLayoutLoadDelegate`.
-
-_Swift:_
-```swift
-class YourClass: PNLayoutLoadDelegate {
-//...
-func layoutDidFinishLoading(_ layout: PNLayout!)
-{
-    // Layout loaded
-}
-func layout(_ layout: PNLayout!, didFailLoading error: Error!)
-{
-    // Layout load failed
-}
-```
-
-_Objective-C:_
-```objective-c
-@interface YourClass () <PNLayoutLoadDelegate>
-//...
-- (void)layoutDidFinishLoading:(PNLayout *)layout
-{
-    // Layout loaded
-}
-- (void)layout:(PNLayout *)layout didFailLoading:(NSError *)error
-{
-    // Layout load failed
-}
-```
-
-You can track the tracking process, user interaction and ad behavior with callbacks using `PNLayoutTrackDelegate`. But you should set delegate only when Layout already loaded.
-You need to set listener as
-
-_Swift:_
-```swift
-class YourClass: PNLayoutTrackDelegate {
-//...
-smallLayout.trackDelegate = self
-//...
-func layoutTrackClick(_ layout: PNLayout!) {
-    // Layout click tracked
-}
-    
-func layoutTrackImpression(_ layout: PNLayout!) {
-    // Layout impression tracked
-}
-```
-
-_Objective-C:_
-```objective-c
-@interface YourClass () <PNLayoutTrackDelegate>
-//...
-smallLayout.trackDelegate = self;
-//...
-- (void)layoutTrackImpression:(PNLayout *)layout
-{
-    // Layout impression tracked
-}
-- (void)layoutTrackClick:(PNLayout *)layout
-{
-    // Layout click tracked
-}
-```
 
 ### 3. Load Ad
 
