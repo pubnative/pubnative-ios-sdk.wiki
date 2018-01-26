@@ -1,4 +1,4 @@
-Once the load callback is invoked you can show the ad using the `show` method or hide externally using `hide`. Expect the user to close the ad by itself unless you have a specific need to hide it. If the ad is not ready any interaction with this method will do nothing.
+Once the load callback is invoked you can show the ad using the `show()` method or hide externally using `hide()`. Expect the user to close the ad by itself unless you have a specific need to hide it. If the ad is not ready any interaction with this method will do nothing.
 
 **Swift:**
 ```swift
