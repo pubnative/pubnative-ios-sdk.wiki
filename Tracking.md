@@ -1,35 +1,34 @@
-### Track ad
-
 For confirming impressions of the ad and handling clicks, the `PNAdModel` has methods to automatically track the ad view items for confirming the impression, and handling to open the offer when the user interacts, you just need to specify the view that contains the ad along with each item to the `startTrackingView` method.
 
-_Swift:_
+**Swift:**
 ```swift
-pubnativeAdModel.startTrackingView(<AD_CONTAINER_VIEW_GROUP>, withViewController:<CONTROLLER>)
+adModel.startTrackingView(<AD_CONTAINER_VIEW_GROUP>, withViewController:<CONTROLLER>)
 ```
 
-_Objective-C:_
+**Objective-C:**
 ```objective-c
-[pubnativeAdModel startTrackingView:<AD_CONTAINER_VIEW_GROUP> withViewController:<CONTROLLER>];
+[adModel startTrackingView:<AD_CONTAINER_VIEW_GROUP> withViewController:<CONTROLLER>];
 ```
 If your ad is removed from the screen or you're exiting the activity, you'll need to stop the tracking process with the following method:
 
-_Swift:_
+**Swift:**
 ```swift
-pubnativeAdModel.stopTracking()
+adModel.stopTracking()
 ```
 
-_Objective-C:_
+**Objective-C:**
 ```objective-c
-[pubnativeAdModel stopTracking];
+[adModel stopTracking];
 ```
 
 You can also set up a `PNAdModelDelegate` to listen for callbacks on the tracking process.
 
-_Swift:_
+**Swift:**
 ```swift
-class YourClass: PNAdModelDelegate {
+class YourClass: PNAdModelDelegate 
+{
 //...
-pubnativeAdModel.delegate = self
+adModel.delegate = self
 //...
 func pubantiveAdDidConfirmImpression(ad: PNAdModel!)
 {
@@ -40,13 +39,15 @@ func pubnativeAdDidClick(ad: PNAdModel!)
 {
     //The ad was clicked, the ad will be opened right after this
 }
+//...
+}
 ```
 
-_Objective-C:_
+**Objective-C:**
 ```objective-c
 @interface YourInterface () PNAdModelDelegate
 //...
-pubnativeAdModel.delegate = self;
+adModel.delegate = self;
 //...
 - (void)pubantiveAdDidConfirmImpression:(PNAdModel *)ad
 {
@@ -57,4 +58,5 @@ pubnativeAdModel.delegate = self;
 {
     //The ad was clicked, the ad will be opened right after this
 }
+//...
 ```
