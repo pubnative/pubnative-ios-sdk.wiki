@@ -11,7 +11,7 @@ Predefined fixed size for Small layout ad view is **`320 x 80`**.
 
 For Small Layout Ads, first, you need to create a layout, then integrate lifecycle callbacks and load the ad. After these steps, you can start using it.
 
-* [Create Small Layout](https://github.com/pubnative/pubnative-ios-sdk/wiki/Small-Layout-Ads)
+* [Create Small Layout](https://github.com/pubnative/pubnative-ios-sdk/wiki/Create-Small-Layout)
 * [Integrate Lifecycle Callbacks for Small Layout]()
 * [Load Small Layout Ad]()
 * [Use Small Layout Ad]()
