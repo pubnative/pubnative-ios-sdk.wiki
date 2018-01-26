@@ -1,5 +1,5 @@
 Large Layout Ad is mediation of standard units that can be configured from the PubNative dashboard. Large Layout Ad view contains a predefined set of icon, banner, title, description, CTA and disclosure view. You can choose an ad type from PubNative dashboard like video only, banner only or description-banner-icon etc.
-You will get a fully created view in Large Layout that can be shown on screen using `show` method. If you want to remove an ad from the screen or you're exiting the activity, you can use `hide` method.
+You will get a fully created view in Large Layout that can be shown on screen using `show()` method. If you want to remove an ad from the screen or you're exiting the activity, you can use `hide()` method.
 
 ## Getting Started
 
