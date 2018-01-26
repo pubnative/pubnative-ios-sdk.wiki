@@ -1,32 +1,33 @@
-Once you have your ad rendered, you should make the model start tracking your view so we can confirm the impression and handle the clicks, this can be done with the following method from the PNAdModel
+Once you have rendered your ad, you should make the model start tracking your view so we can confirm the impression and handle the clicks, this can be done with the following method from the **PNAdModel**
 
-_Swift:_
+**Swift:**
 ```swift
 pubnativeAdModel.startTrackingView(<AD_CONTAINER_VIEW>, with: <YOUR_CONTROLLER>)
 ```
 
-_Objective-C:_
+**Objective-C:**
 ```objective-c
 [pubnativeAdModel startTrackingView:<AD_CONTAINER_VIEW> withViewController:<YOUR_CONTROLLER>];
 ```
 
-If your ad is removed from the screen or you're exiting the activity, you'll need to stop the tracking process with the following method:
+If your ad is removed from the screen or you're exiting the ViewController, you'll need to stop the tracking process with the following method:
 
-_Swift:_
+**Swift:**
 ```swift
 pubnativeAdModel.stopTracking()
 ```
 
-_Objective-C:_
+**Objective-C:**
 ```objective-c
 [pubnativeAdModel stopTracking];
 ```
 
 You can also set up a `PNAdModelDelegate` to listen for callbacks on the tracking process.
 
-_Swift:_
+**Swift:**
 ```swift
-class YourClass: PNAdModelDelegate {
+class YourClass: PNAdModelDelegate 
+{
 //...
 pubnativeAdModel.delegate = self
 //...
@@ -39,9 +40,11 @@ func pubnativeAdDidClick(ad: PNAdModel!)
 {
     //The ad was clicked, the ad will be opened right after this
 }
+//...
+}
 ```
 
-_Objective-C:_
+**Objective-C:**
 ```objective-c
 @interface YourInterface () PNAdModelDelegate
 //...
@@ -56,4 +59,8 @@ pubnativeAdModel.delegate = self;
 {
     //The ad was clicked, the ad will be opened right after this
 }
+//...
 ```
+
+***
+**[<- Fill View With Data](https://github.com/pubnative/pubnative-ios-sdk/wiki/Fill-View-With-Data)
