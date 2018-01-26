@@ -14,7 +14,7 @@
 
 
 **Misc**
-* [License](https://github.com/pubnative/pubnative-ios-sdk/wiki/MIT-License)
+* [License](https://github.com/pubnative/pubnative-ios-sdk/wiki/License)
 * [Contribution](https://github.com/pubnative/pubnative-ios-sdk/wiki/Contribution)
 
 
