@@ -60,7 +60,7 @@ func pubnativeRequest(_ request: PNRequest!, didLoad ad: PNAdModel!)
 //...
 ```
 
-#### Cache Resource
+## Cache Resource
 
 By default, resources would be cached before serving the ad. You can set it to false as follows in order to use URLs to download resources like an icon, banner etc.
 
