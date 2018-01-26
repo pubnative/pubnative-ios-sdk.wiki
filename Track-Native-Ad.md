@@ -2,24 +2,24 @@ Once you have rendered your ad, you should make the model start tracking your vi
 
 **Swift:**
 ```swift
-pubnativeAdModel.startTrackingView(<AD_CONTAINER_VIEW>, with: <YOUR_CONTROLLER>)
+adModel.startTrackingView(<AD_CONTAINER_VIEW>, with: <YOUR_CONTROLLER>)
 ```
 
 **Objective-C:**
 ```objective-c
-[pubnativeAdModel startTrackingView:<AD_CONTAINER_VIEW> withViewController:<YOUR_CONTROLLER>];
+[adModel startTrackingView:<AD_CONTAINER_VIEW> withViewController:<YOUR_CONTROLLER>];
 ```
 
 If your ad is removed from the screen or you're exiting the ViewController, you'll need to stop the tracking process with the following method:
 
 **Swift:**
 ```swift
-pubnativeAdModel.stopTracking()
+adModel.stopTracking()
 ```
 
 **Objective-C:**
 ```objective-c
-[pubnativeAdModel stopTracking];
+[adModel stopTracking];
 ```
 
 You can also set up a `PNAdModelDelegate` to listen for callbacks on the tracking process.
@@ -29,7 +29,7 @@ You can also set up a `PNAdModelDelegate` to listen for callbacks on the trackin
 class YourClass: PNAdModelDelegate 
 {
 //...
-pubnativeAdModel.delegate = self
+adModel.delegate = self
 //...
 func pubantiveAdDidConfirmImpression(ad: PNAdModel!)
 {
@@ -48,7 +48,7 @@ func pubnativeAdDidClick(ad: PNAdModel!)
 ```objective-c
 @interface YourInterface () PNAdModelDelegate
 //...
-pubnativeAdModel.delegate = self;
+adModel.delegate = self;
 //...
 - (void)pubantiveAdDidConfirmImpression:(PNAdModel *)ad
 {
