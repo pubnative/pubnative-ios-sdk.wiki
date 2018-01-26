@@ -10,7 +10,7 @@
 * [Native Ads](https://github.com/pubnative/pubnative-ios-sdk/wiki/Native-Ads)
 * [Small Layout Ads](https://github.com/pubnative/pubnative-ios-sdk/wiki/Small-Layout-Ads)
 * [Medium Layout Ads](https://github.com/pubnative/pubnative-ios-sdk/wiki/Medium-Layout-Ads)
-* [Large Layout Ads](https://github.com/pubnative/pubnative-ios-sdk/wiki/Large-Layout)
+* [Large Layout Ads](https://github.com/pubnative/pubnative-ios-sdk/wiki/Large-Layout-Ads)
 
 
 **Misc**
