@@ -1,4 +1,4 @@
-You can create predefined Medium Layout Ad request using `PNMediumLayout`
+You can create predefined Medium Layout Ad request using **PNMediumLayout**.
 
 **Swift:**
 ```swift
