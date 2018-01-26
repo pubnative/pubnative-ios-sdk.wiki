@@ -4,7 +4,7 @@ There are certain parameters that should be configured in the SDK before doing a
 
 **Swift:**
 ```swift
-Pubnative.setCoppaMode(bool)
+Pubnative.setCoppaMode(Bool)
 ```
 
 **Objective-C:**
