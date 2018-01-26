@@ -38,7 +38,7 @@ targeting.gender = "<GENDER>";     // "F" for female, "M" for male
 
 ## Test Mode
 
-In development, you should setup Test Mode as `true` for our SDK and disable it in the release. It allows not to track impressions and tracks on the server side of development application:
+In development, you should setup Test Mode as **`true`** for our SDK and disable it in the release. It allows not to track impressions and tracks on the server side of development application:
 
 **Swift:**
 ```swift
