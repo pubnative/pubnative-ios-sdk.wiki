@@ -19,21 +19,6 @@ For Medium Layout Ads, first, you need to create a layout, then integrate lifecy
 ***
 **[<- Configure the iOS SDK](https://github.com/pubnative/pubnative-ios-sdk/wiki/Configure-the-iOS-SDK)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[-> Large Layout Ads](https://github.com/pubnative/pubnative-ios-sdk/wiki/Large-Layout-Ads)**
 
-### 3. Load Ad
-
-To load Medium layout Ad
-
-_Swift:_
-```swift
-mediumLayout.load(withAppToken: "<YOUR_APP_TOKEN>", placement: "<YOUR_PLACEMENT>", delegate: self)
-```
-
-_Objective-C:_
-```objective-c
-[mediumLayout loadWithAppToken:@"<YOUR_APP_TOKEN>" placement:@"<YOUR_PLACEMENT>" delegate:self];
-```
-For getting callbacks from `PNLayout`, you should implement `PNLayoutLoadDelegate` for your class. Once an ad is loaded, You will get a fully created view that can be placed in any View.
-
 ### 4. Use the ad
 
 Once the load callback is over, this layout returns, as a result, an initialized view that can be used inside your own ad container. Impressions and clicks are tracked directly from the SDK, but you need to call `startTrackingView` method so the layout starts listening for clicks and checking the ad on the screen. You can extract the view from `mediumLayout.viewController.view`.
