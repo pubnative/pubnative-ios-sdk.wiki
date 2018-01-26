@@ -3,7 +3,7 @@ It means using PubNative Mediation SDK you can integrate PubNative network as we
 
 ### Step 1. Requirements
 
-Before migrating from PubNative Library to PubNative SDK, you need to get `**Placement Name**` and `**App Token**` configured in the PubNative Dashboard and OS should be greater than 8.0. Other requirements will remain same for PubNative SDK.
+Before migrating from PubNative Library to PubNative SDK, you need to get **`Placement Name`** and **`App Token`** configured in the PubNative Dashboard and OS should be greater than 8.0. Other requirements will remain same for PubNative SDK.
 
 ### Step 2. Replace Dependency  
 
@@ -86,9 +86,9 @@ func pubantiveAdDidConfirmImpression(ad: PNAdModel!)
 {
     //Impression was just recorded
 }
-```
 //...
 }
+```
 
 **Objective-C:**
 ```objective-c
@@ -105,7 +105,7 @@ model.delegate = self;
 {
     //The ad was clicked, the ad will be opened right after this
 }
-```
 //...
+```
 
 _You can find more about tracking ad view [here](https://github.com/pubnative/pubnative-ios-sdk/wiki/Tracking)_
