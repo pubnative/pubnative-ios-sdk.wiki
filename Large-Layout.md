@@ -17,21 +17,6 @@ For Large Layout Ads, first, you need to create a layout, then integrate lifecyc
 ***
 **[<- Configure the iOS SDK](https://github.com/pubnative/pubnative-ios-sdk/wiki/Configure-the-iOS-SDK)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[-> License](https://github.com/pubnative/pubnative-ios-sdk/wiki/License)**
 
-### 3. Load Ad
-
-To load Large layout Ad
-
-_Swift:_
-```swift
-largeLayout.load(withAppToken: "<YOUR_APP_TOKEN>", placement: "<YOUR_PLACEMENT>", delegate: self)
-```
-
-_Objective-C:_
-```objective-c
-[largeLayout loadWithAppToken:@"<YOUR_APP_TOKEN>" placement:@"<YOUR_PLACEMENT>" delegate:self];
-```
-For getting callbacks from `PNLayout`, you should implement `PNLayoutLoadDelegate` for your class. Once an ad is loaded, you will get a fully created view in Large Layout that can be shown on screen using `show` method. If you want to remove an ad from the screen, you can use `hide` method.
-
 ### 4. Use the ad
 
 Once the PNLayoutLoadDelegate callback is invoked you can show the ad using the `show` method or hide externally using `hide`. Expect the user to close the ad by itself unless you have a specific need to hide it. If the ad is not ready any interaction with this method will do nothing
