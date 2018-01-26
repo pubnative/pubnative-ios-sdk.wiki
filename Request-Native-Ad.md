@@ -2,13 +2,13 @@ In order to request an ad, you need to create a request, fill it with your data 
 
 You can set up several data before starting the request by using the `PNRequest` helper methods. This is an optional usage but in the long term, it will seriously improve your ad placement behavior.
 
-_Swift:_
+**Swift:**
 ```swift
 let request = PNRequest()
 request.start(withAppToken:"<APP_TOKEN>", placementName:"<PLACEMENT_NAME>", delegate: self)
 ```
 
-_Objective-C:_
+**Objective-C:**
 ```objective-c
 PNRequest *request = [[PNRequest alloc] init]
 [request startWithAppToken:@"<APP_TOKEN>" placementName:@"<PLACEMENT_NAME>" delegate: self]
@@ -16,7 +16,7 @@ PNRequest *request = [[PNRequest alloc] init]
 
 For getting callbacks from `PNRequest`, you should implement `PNRequestDelegate` for your class:
 
-_Swift:_
+**Swift:**
 ```swift
 class YourClass: PNRequestDelegate
 {
@@ -39,7 +39,7 @@ func pubnativeRequest(_ request: PNRequest!, didLoad ad: PNAdModel!)
 }
 ```
 
-_Objective-C:_
+**Objective-C:**
 ```objective-c
 @interface YourClass () <PNRequestDelegate>
 //...
@@ -64,12 +64,12 @@ _Objective-C:_
 
 By default, resources would be cached before serving the ad. You can set it to false as follows in order to use URLs to download resources like an icon, banner etc.
 
-_Swift:_
+**Swift:**
 ```swift
 request.cacheResources = Bool
 ```
 
-_Objective-C:_
+**Objective-C:**
 ```objective-c
 request.cacheResources = BOOL;
 ```
