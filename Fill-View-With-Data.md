@@ -1,4 +1,4 @@
-To display Native Ads, you need to create a renderer instance, (type of `PNAdModelRenderer`) and bind all your view elements into it and then pass this instance to **PNAdModel**'s `renderAd()` method:
+To display Native Ads, you need to create a renderer instance, (type of **PNAdModelRenderer**) and bind all your view elements into it and then pass this instance to **PNAdModel**'s `renderAd()` method:
 
 **Swift:**
 ```swift
