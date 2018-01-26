@@ -2,6 +2,8 @@
 1. Simply drag and drop the **Pubnative.framework** file to **Embedded Binaries** section on project configuration page.
 2. Select your target and navigate to the **Build Phases**. Then, add a **Run Script** step to your build steps.
 
+![](https://github.com/pubnative/pubnative-ios-sdk/blob/master/wiki-images/Add-Run-Script.png)
+
 3. Put it after your step to Embed Frameworks, set it to use `/bin/sh` and enter the following script:
 
 ```shell
