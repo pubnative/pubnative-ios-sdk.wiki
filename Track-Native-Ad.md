@@ -22,7 +22,7 @@ adModel.stopTracking()
 [adModel stopTracking];
 ```
 
-You can also set up a `PNAdModelDelegate` to listen for callbacks on the tracking process.
+You can also set up a **PNAdModelDelegate** to listen for callbacks on the tracking process.
 
 **Swift:**
 ```swift
