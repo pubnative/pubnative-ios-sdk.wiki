@@ -1,13 +1,16 @@
-Pubnative's native advertisements follow the natural form and function of the user experience. Native advertisements take the shape into which they are placed. Native ads provide contents of the ad to the publisher, it's up to the publisher to make a design of the ad according to the app.
+PubNative's Native Ads follow the natural form and function of the user experience. Native Ads take the shape into which they are placed. They provide contents of the ad to the publisher, it's up to the publisher to make a design of the ad according to the app.
 
 ### Getting Started
 
-* Before integrating native ads in your app, you’ll need to go through the steps in our Getting started guide, create an account on PubNative and integrate the SDK into your project.
-* Add a native ad unit to your app in the PubNative dashboard.
+* Before integrating Native Ads into your app, you’ll need to create an account on PubNative and integrate the PubNative iOS SDK into your project.
+* Add a Native Ad unit to your app in the PubNative dashboard.
 * Make sure you have added the ad network SDKs you wish to use to your app.
 
-For native ad you need to first create a request, fill it with your data and start it providing a callback for the ad response.
+For Native Ads, first, you need to create a request then fill it with your data and start it providing a callback for the ad response.
 
 * [Request Native Ad](https://github.com/pubnative/pubnative-ios-sdk/wiki/Request-Native-Ad)
-* [Fill view with data](https://github.com/pubnative/pubnative-ios-sdk/wiki/Fill-view)
+* [Fill View With Data](https://github.com/pubnative/pubnative-ios-sdk/wiki/Fill-view)
 * [Track Native Ad](https://github.com/pubnative/pubnative-ios-sdk/wiki/Track-Native-Ad)
+
+***
+**[<- Configure the iOS SDK](https://github.com/pubnative/pubnative-ios-sdk/wiki/Configure-the-iOS-SDK)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[-> Small Layout Ads](https://github.com/pubnative/pubnative-ios-sdk/wiki/Small-Layout-Ads)**
