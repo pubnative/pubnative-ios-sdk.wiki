@@ -115,11 +115,16 @@ You can also set up a delegate on the model to listen for callbacks on the track
 class YourClass: PNAdModelDelegate 
 {
 //...
-model.delegate = self
+adModel.delegate = self
 //...
 func pubantiveAdDidConfirmImpression(ad: PNAdModel!)
 {
     //Impression was just recorded
+}
+
+func pubnativeAdDidClick(ad: PNAdModel!)
+{
+    //The ad was clicked, the ad will be opened right after this
 }
 //...
 }
@@ -129,14 +134,14 @@ func pubantiveAdDidConfirmImpression(ad: PNAdModel!)
 ```objective-c
 @interface YourInterface () PNAdModelDelegate
 //...
-model.delegate = self;
+adModel.delegate = self;
 //...
-- (void)pubantiveAdDidConfirmImpression:(PubnativeAdModel *)ad
+- (void)pubantiveAdDidConfirmImpression:(PNAdModel *)ad
 {
     //Impression was just recorded
 }
 
-- (void)pubnativeAdDidClick:(PubnativeAdModel *)ad
+- (void)pubnativeAdDidClick:(PNAdModel *)ad
 {
     //The ad was clicked, the ad will be opened right after this
 }
