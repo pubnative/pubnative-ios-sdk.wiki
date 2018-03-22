@@ -22,7 +22,7 @@ var targeting = PNAdTargetingModel()
 targeting.age = <AGE>
 targeting.education = "<EDUCATION>"
 targeting.interests = <ARRAY_OF_THE_INTERESTS>
-targeting.gender = "<GENDER>"     // "F" for female, "M" for male
+targeting.gender = "<GENDER>"     // "f" for female, "m" for male
 Pubnative.setTargeting(targeting)
 ```
 
@@ -32,7 +32,7 @@ PNAdTargetingModel *targeting = [[PNAdTargetingModel alloc] init];
 targeting.age = <AGE>;
 targeting.education = "<EDUCATION>";
 targeting.interests = <ARRAY_OF_THE_INTERESTS>;
-targeting.gender = "<GENDER>";     // "F" for female, "M" for male
+targeting.gender = "<GENDER>";     // "f" for female, "m" for male
 [Pubnative setTargeting:targeting];
 ```
 
